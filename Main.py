@@ -240,7 +240,6 @@ def lancer_vague(joueur, equipe, monstre):
 
         afficher_evenements(joueur, evenements)
 
-        # input("")
 
     return est_equipe_en_vie(equipe)
 
@@ -451,6 +450,10 @@ def afficher_leaderboard_joueur(db, player):
     scores_db.append(player)
     scores = get_top_scores(scores_db)
     afficher_scores(scores)
+
+# fonction pour menu de combat (combat, objets, inventaire)
+    # affichage du menu
+    # séledction du choix
 
 
 main()

@@ -27,6 +27,19 @@ MONSTERS = [
 	{"NOM":"Squelette" ,"ATK": 15, "DEF": 4, "PV": 90, "DEAD": False},
 ]
 
+ITEMS = [
+	{"NOM": "Potion de soin", "description": "Soigne 50 PV", "effect_on": "PV", "value": 50},
+	{"NOM": "Potion de force", "description": "Augmente l'attaque de 5", "effect_on": "ATK", "value": 5},
+	{"NOM": "Potion de défense", "description": "Augmente la défense de 5", "effect_on": "DEF", "value": 5},
+	{"NOM": "Potion de résurection", "description": "Resucite un personnage", "effect_on": "PV", "value": 100, "resurrect": True},
+]
+
+EQUIPEMENTS = [
+	{"NOM": "Épée longue", "description": "Augmente l'attaque de 10", "effect_on": "ATK", "value": 10},
+	{"NOM": "Bouclier en acier", "description": "Augmente la défense de 10", "effect_on": "DEF", "value": 10},
+	{"NOM": "Armure en cuir", "description": "Augmente la défense de 5", "effect_on": "DEF", "value": 5},
+]
+
 CHOIX_MENU = {
     "Démarrer le jeu" : {"text" : "Démarrer le jeu"},
     "Leaderboard" : {"text" : "Leaderboard"},
