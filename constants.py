@@ -15,16 +15,16 @@ CHARACTERS = {
 }
 
 MONSTERS = [
-	{"NOM":"Gobelin" ,"ATK": 10, "DEF": 5, "PV": 50, "DEAD": False},
-	{"NOM":"Orc" ,"ATK": 20, "DEF": 8, "PV": 120, "DEAD": False},
-	{"NOM":"Dragon" ,"ATK": 35, "DEF": 20, "PV": 300, "DEAD": False},
-	{"NOM":"Zombie" ,"ATK": 12, "DEF": 6, "PV": 70, "DEAD": False},
-	{"NOM":"Troll" ,"ATK": 25, "DEF": 15, "PV": 200, "DEAD": False},
-	{"NOM":"Spectre" ,"ATK": 18, "DEF": 10, "PV": 100, "DEAD": False},
-	{"NOM":"Golem" ,"ATK": 30, "DEF": 25, "PV": 250, "DEAD": False},
-	{"NOM":"Vampire" ,"ATK": 22, "DEF": 12, "PV": 150, "DEAD": False},
-	{"NOM":"Loup-garou", "ATK": 28, "DEF": 18, "PV": 180, "DEAD": False},
-	{"NOM":"Squelette" ,"ATK": 15, "DEF": 7, "PV": 90, "DEAD": False},
+	{"NOM":"Gobelin" ,"ATK": 10, "DEF": 2, "PV": 50, "DEAD": False},
+	{"NOM":"Orc" ,"ATK": 20, "DEF": 4, "PV": 120, "DEAD": False},
+	{"NOM":"Dragon" ,"ATK": 35, "DEF": 10, "PV": 300, "DEAD": False},
+	{"NOM":"Zombie" ,"ATK": 12, "DEF": 3, "PV": 70, "DEAD": False},
+	{"NOM":"Troll" ,"ATK": 25, "DEF": 8, "PV": 200, "DEAD": False},
+	{"NOM":"Spectre" ,"ATK": 18, "DEF": 5, "PV": 100, "DEAD": False},
+	{"NOM":"Golem" ,"ATK": 30, "DEF": 18, "PV": 250, "DEAD": False},
+	{"NOM":"Vampire" ,"ATK": 22, "DEF": 6, "PV": 150, "DEAD": False},
+	{"NOM":"Loup-garou", "ATK": 28, "DEF": 9, "PV": 180, "DEAD": False},
+	{"NOM":"Squelette" ,"ATK": 15, "DEF": 4, "PV": 90, "DEAD": False},
 ]
 
 CHOIX_MENU = {

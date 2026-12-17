@@ -121,7 +121,7 @@ def recuperer_persos_db(db):
 
 
 def create_perso_message(perso):
-    return f"{perso['name']} - ATK : {perso['attack']} - HP : {perso['hp']} - DEF : {perso['defense']}"
+    return f"{perso['name']} - ATK : {perso['ATK']} - HP : {perso['PV']} - DEF : {perso['DEF']}"
 
 
 def create_persos_message(persos):
@@ -140,7 +140,7 @@ def recuperer_monstres_db(db):
 
 
 def est_entite_en_vie(entite):
-    return entite["hp"] > 0
+    return entite["PV"] > 0
 
 
 def est_equipe_en_vie(equipe):
@@ -198,9 +198,12 @@ def choose_target_in_team(equipe):
 
 
 def infliger_degats(atk, defn):
-    degats = max(atk["attack"] - defn["defense"], 1)
-    defn["hp"] = max(defn["hp"] - degats, 0)
+    degats = max(atk["ATK"] - defn["DEF"], 1)
+    defn["PV"] = max(defn["PV"] - degats, 0)
     return f"{atk['name']} inflige {degats} degats a {defn['name']}"
+
+# fonction inventaire
+    #
 
 
 def copy_entity(entite):
@@ -252,7 +255,7 @@ def creer_titre_tour(player):
 
 
 def creer_text_equipe(equipe):
-    return "\n".join([f"{membre['name']} - HP: {membre['hp']}" for membre in equipe])
+    return "\n".join([f"{membre['name']} - HP: {membre['PV']}" for membre in equipe])
 
 
 def creer_team_panel(equipe):
@@ -261,7 +264,7 @@ def creer_team_panel(equipe):
 
 
 def creer_text_monstre(monstre):
-    return f"{monstre['name']} - HP: {monstre['hp']}"
+    return f"{monstre['name']} - HP: {monstre['PV']}"
 
 
 def creer_monstre_panel(monstre):
@@ -322,7 +325,7 @@ def lancer_jeu(db):
 
 def replay():
     choice = get_valid_choice(
-        "Voulez-vous rejouer ?\n1. Oui\n2. Non\nEntrez votre choix: ",
+        "Voulez-vous rejouer ?",
         ["1. Oui", "2. Non"],
         error_message_choice,
     )
@@ -382,7 +385,7 @@ client = pymongo.MongoClient(os.getenv("MONGO_URL"))
 
 
 def connect_db():
-    return client["game_db"]
+    return client["rpg_game"]
 
 
 def main():
