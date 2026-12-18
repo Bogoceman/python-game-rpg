@@ -3,6 +3,10 @@
         # le créer le fichier de sauvegarde
     # sinon
         # le charger
+ 
+ 
+ 
         
         
 # sauvegarder la partie du joueur pour la charger plus tard a la demande
+    # 

@@ -16,6 +16,15 @@ def lancer_processus(choice, db):
     else:
         print("Choix invalide")
 
+# une fois le jeu lancé proposer de créer une partie ou de la charger avec le pseudo
+    # afficher les 2 choix (créer partie ou charger partie)
+    # si le choix est 1 : 
+        # lancer le jeu normalement (l'id de la sauvegarde sera le pseudo du joueur)
+    # si le choix est 2 :
+        # demander le pseudo du joueur
+        # vérifier si la sauvegarde existe
+            # si oui : charger la partie
+            # si non : afficher un message d'erreur et revenir au menu principal
 
 def main():
     db = connect_db()
