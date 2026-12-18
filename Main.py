@@ -85,6 +85,7 @@ def est_nom_unique(nom, db):
 #         creer la liste des persos dispo (persos, team)
 #         recuperer un choix valide (persos dispos)
 #         Ajouter le perso choisi a l'equipe
+
 def creer_equipe(db):
     persos_db = recuperer_persos_db(db)
     equipe = []
@@ -202,8 +203,6 @@ def infliger_degats(atk, defn):
     defn["PV"] = max(defn["PV"] - degats, 0)
     return f"{atk['name']} inflige {degats} degats a {defn['name']}"
 
-# fonction inventaire
-    #
 
 
 def copy_entity(entite):
@@ -290,7 +289,7 @@ def afficher_evenements(player, evenements):
         console.print(titre_tour)
         console.print(Columns([team, infos, monster]))
 
-        sleep(2)
+        input("Appuyez sur Entrée pour continuer...")
 
 
 def lancer_combat_a_mort(db, joueur, equipe):
@@ -427,7 +426,7 @@ def get_sorted_scores(list_scores):
 def afficher_scores(scores):
     for score in scores:
         print(f"{score['player_name']} : {score['waves']}")
-    sleep(0.5)
+    input("Appuyez sur Entrée pour continuer...")
 
 
 def get_top_scores(list_scores):
@@ -451,9 +450,37 @@ def afficher_leaderboard_joueur(db, player):
     scores = get_top_scores(scores_db)
     afficher_scores(scores)
 
-# fonction pour menu de combat (combat, objets, inventaire)
+# fonction pour menu de combat (combat, equipement, inventaire)
     # affichage du menu
-    # séledction du choix
+    # récupération du choix de l'utilisateur
+    # si le choix est combat
+        # lancer le combat
+    # si le choix est objets
+        # afficher les objets
+    # si le choix est inventaire
+        # afficher l'inventaire
+    # passer au tour suivant
+    
+# fonction afficher l'equipement
+    # afficher les objets de l'equipement leurs descriptions et leurs effets
+    # récuperer le choix de l'utilisateur
+    # si le choix est valide (si le personnage n'a pas déjà cet équipement)
+        # récupérer l'objet choisi
+        # l'utiliser choisis sur quel personnage de l'équipe l'equipper 
+            # l'utilisateur choisit sur quel partie l'equiper     
+
+
+# fonction afficher l'inventaire
+    # afficher les objets de l'inventaire leurs descriptions et leurs effets
+    # récuperer le choix de l'utilisateur
+    # si le choix est valide
+        # récupérer l'objet choisi
+        # récuperer le personnage cible
+        # appliquer l'effet de l'objet sur le personnage
+        # retirer l'objet de l'inventaire
+
+
+
 
 
 main()
