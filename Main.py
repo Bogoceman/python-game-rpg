@@ -23,8 +23,8 @@ def lancer_processus(choice, db):
     # si le choix est 2 :
         # demander le pseudo du joueur
         # vérifier si la sauvegarde existe
-            # si oui : charger la partie
-            # si non : afficher un message d'erreur et revenir au menu principal
+            # si oui : charger la partie avec le fichier correspondant au pseudo du joueur
+        # si non : afficher un message d'erreur et revenir au menu principal
 
 def main():
     db = connect_db()

@@ -10,6 +10,7 @@ from leaderboard import (
 )
 from menu import error_message_choice, get_valid_choice
 from player import afficher_score, creer_equipe, creer_joueur
+from save import test_save
 
 
 def lancer_combat_a_mort(db, joueur, equipe):
@@ -25,6 +26,7 @@ def lancer_combat_a_mort(db, joueur, equipe):
 
 def lancer_jeu(db):
     joueur = creer_joueur(db)
+    test_save(joueur.name)
 
     while True:
         equipe = creer_equipe(db)
