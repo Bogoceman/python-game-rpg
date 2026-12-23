@@ -1,1 +1,3 @@
-save_data/*.json
+save_data/*
+
+!save_data/.gitkeep
